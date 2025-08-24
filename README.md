@@ -41,7 +41,7 @@ A comprehensive React application for tracking investment portfolio performance,
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/your-username/portfolio-performance-tracker.git
+   git clone https://github.com/your-username/Twigg_Project.git
    cd portfolio-performance-tracker
    ```
 
